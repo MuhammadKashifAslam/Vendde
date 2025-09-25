@@ -1,0 +1,7 @@
+<svg id="lock_black_24dp" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <g id="Group_1627" data-name="Group 1627">
+    <path id="Path_1676" data-name="Path 1676" d="M0,0H40V40H0Z" fill="none"/>
+    <path id="Path_1677" data-name="Path 1677" d="M0,0H40V40H0Z" fill="none" opacity="0.87"/>
+  </g>
+  <path id="Path_1678" data-name="Path 1678" d="M27.326,12.666H25.66V9.333A8.331,8.331,0,1,0,9,9.333v3.333H7.332A3.343,3.343,0,0,0,4,16V32.664A3.343,3.343,0,0,0,7.332,36H27.326a3.343,3.343,0,0,0,3.332-3.333V16A3.343,3.343,0,0,0,27.326,12.666Zm-15-3.333a5,5,0,1,1,10,0v3.333h-10Zm15,23.331H7.332V16H27.326Zm-10-5A3.333,3.333,0,1,0,14,24.331,3.343,3.343,0,0,0,17.329,27.664Z" transform="translate(2.671 0.668)" fill="#fff"/>
+</svg>

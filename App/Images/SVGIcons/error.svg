@@ -1,0 +1,9 @@
+ <Svg
+      width={width}
+      height={height}
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 20 20">
+      <Path
+        d="M10 0a10 10 0 1010 10A10 10 0 0010 0zm1 15H9v-2h2zm0-4H9V5h2z"
+        fill="#ff4e4e"></Path>
+    </Svg>

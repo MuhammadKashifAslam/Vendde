@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="23.228" height="23.228" viewBox="0 0 23.228 23.228">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="arrow_back_black_24dp" transform="translate(23.228 23.228) rotate(180)">
+    <path id="Path_1657" data-name="Path 1657" class="cls-1" d="M0,0H23.228V23.228H0Z"/>
+    <path id="Path_1658" data-name="Path 1658" class="cls-2" d="M15.485,6.775H3.707l5.41-5.41L7.743,0,0,7.743l7.743,7.743,1.365-1.365-5.4-5.41H15.485Z" transform="translate(3.871 3.871)"/>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "243402612118",
+    "project_id": "venddee-342109",
+    "storage_bucket": "venddee-342109.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:243402612118:android:d0d386a522f2cdf55a51b7",
+        "android_client_info": {
+          "package_name": "com.vendde"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "243402612118-88jrld80kojn7eocv25jnbum4h8m6fc9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.vendde",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "243402612118-538ebonfhmqvdo29dvdq0hhaullrkb9r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCz4CDy68DU5jU-k-3ave1v8AJ1gpTOC20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "243402612118-538ebonfhmqvdo29dvdq0hhaullrkb9r.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

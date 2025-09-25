@@ -1,0 +1,21 @@
+diff --git a/node_modules/rn-range-slider/index.tsx b/node_modules/rn-range-slider/index.tsx
+index 37163ae..cbe9aa5 100644
+--- a/node_modules/rn-range-slider/index.tsx
++++ b/node_modules/rn-range-slider/index.tsx
+@@ -188,7 +188,7 @@ const Slider: React.FC<SliderProps> = ({
+   const {panHandlers} = useMemo(
+     () =>
+       PanResponder.create({
+-        onStartShouldSetPanResponderCapture: falseFunc,
++        onStartShouldSetPanResponderCapture: trueFunc,
+         onMoveShouldSetPanResponderCapture: falseFunc,
+         onPanResponderTerminationRequest: falseFunc,
+         onPanResponderTerminate: trueFunc,
+@@ -204,6 +204,7 @@ const Slider: React.FC<SliderProps> = ({
+             return;
+           }
+           const {numberActiveTouches} = gestureState;
++
+           if (numberActiveTouches > 1) {
+             return;
+           }

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">
+  <g id="build_circle_black_24dp" transform="translate(0 0)">
+    <g id="Group_2468" data-name="Group 2468" transform="translate(0 0)">
+      <rect id="Rectangle_9100" data-name="Rectangle 9100" width="28" height="28" transform="translate(0 0.001)" fill="none"/>
+    </g>
+    <g id="Group_2470" data-name="Group 2470" transform="translate(1.941 1.76)">
+      <g id="Group_2469" data-name="Group 2469">
+        <path id="Path_2018" data-name="Path 2018" d="M13.771,2A11.771,11.771,0,1,0,25.543,13.771,11.776,11.776,0,0,0,13.771,2Zm5.768,15.88-1.648,1.648a.583.583,0,0,1-.836,0l-4.014-4.014a4.072,4.072,0,0,1-4.956-5.78L10.852,12.5l1.66-1.66L9.746,8.086a4.072,4.072,0,0,1,5.78,4.956l4.014,4.014A.59.59,0,0,1,19.539,17.88Z" transform="translate(-2 -2)" fill="#fff" fill-rule="evenodd"/>
+      </g>
+    </g>
+  </g>
+</svg>

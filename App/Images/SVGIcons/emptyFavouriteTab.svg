@@ -1,0 +1,25 @@
+<svg width="100" height="100"  xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 291 291">
+    <defs>
+      <clipPath id="clip-path">
+        <rect id="Rectangle_15125" width="77.196" height="10.817" fill="#111014"></rect>
+      </clipPath>
+    </defs>
+    <g id="Ellipse_4510" fill="#fff" stroke="#707070" stroke-width="1" opacity="0.05">
+      <circle cx="145.5" cy="145.5" r="145.5" stroke="none"></circle>
+      <circle cx="145.5" cy="145.5" r="145" fill="none"></circle>
+    </g>
+    <g id="Group_11900" transform="translate(70.655 68.072)">
+      <g id="Group_11898" transform="translate(38.589 144.038)">
+        <g id="Group_11897">
+          <g id="Group_11896" clip-path="url(#clip-path)">
+            <path id="Path_20025" d="M452.127,1404.907c0,2.987-17.281,5.409-38.6,5.409s-38.6-2.422-38.6-5.409,17.281-5.409,38.6-5.409,38.6,2.422,38.6,5.409" transform="translate(-374.931 -1399.498)" fill="#111014"></path>
+          </g>
+        </g>
+      </g>
+      <rect id="Rectangle_15126" width="149.692" height="154.856" fill="none"></rect>
+      <g id="favorite-24px" transform="translate(22.475 17)">
+        <path id="Path_20026" d="M0,0H105.441V105.441H0Z" fill="none"></path>
+        <path id="Path_20027" d="M45.934,83.618l-6.37-5.8C16.937,57.3,2,43.77,2,27.164A23.929,23.929,0,0,1,26.164,3a26.309,26.309,0,0,1,19.77,9.182A26.309,26.309,0,0,1,65.7,3,23.929,23.929,0,0,1,89.867,27.164c0,16.607-14.937,30.138-37.563,50.7Z" transform="translate(6.787 10.18)" fill="#eeedf0"></path>
+      </g>
+    </g>
+</svg>

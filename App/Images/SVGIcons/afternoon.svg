@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361" height="136" viewBox="0 0 361 136">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#497cde"/>
+      <stop offset="1" stop-color="#5f83c9"/>
+    </linearGradient>
+    <filter id="Rectangle_6816" x="0" y="0" width="361" height="136" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.973"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g transform="matrix(1, 0, 0, 1, 0, 0)" filter="url(#Rectangle_6816)">
+    <rect id="Rectangle_6816-2" data-name="Rectangle 6816" width="343" height="118" rx="5" transform="translate(9 6)" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

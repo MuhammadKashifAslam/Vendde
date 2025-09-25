@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g id="Group_1647" data-name="Group 1647" transform="translate(-30 -1310)">
+    <g id="Group_1646" data-name="Group 1646">
+      <g id="Ellipse_1138" data-name="Ellipse 1138" transform="translate(30 1310)" fill="#8A55D3" stroke="#8A55D3" stroke-width="1">
+        <circle cx="12" cy="12" r="12" stroke="none"/>
+        <circle cx="12" cy="12" r="11.5" fill="none"/>
+      </g>
+    </g>
+    <g id="check-black-18dp" transform="translate(35 1315)">
+      <path id="Path_1252" data-name="Path 1252" d="M0,0H14V14H0Z" fill="none"/>
+      <path id="Path_1253" data-name="Path 1253" d="M6.667,11.783l-2.45-2.45L3.4,10.15l3.267,3.267,7-7L12.85,5.6Z" transform="translate(-1.417 -2.333)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="35" height="33.609" viewBox="0 0 35 33.609">
+  <g id="Group_1652" data-name="Group 1652" transform="translate(-124 -103.391)">
+    <g id="lock-24px" transform="translate(131.828 103.391)">
+      <path id="Path_1325" data-name="Path 1325" d="M0,0H17.609V17.609H0Z" fill="none"/>
+      <g id="Group_1647" data-name="Group 1647">
+        <g id="Group_1649" data-name="Group 1649">
+          <path id="Path_1326" data-name="Path 1326" d="M14.272,6.136h-.734V4.669a3.669,3.669,0,1,0-7.337,0V6.136H5.467A1.472,1.472,0,0,0,4,7.6v7.337a1.472,1.472,0,0,0,1.467,1.467h8.8a1.472,1.472,0,0,0,1.467-1.467V7.6A1.472,1.472,0,0,0,14.272,6.136Zm-4.4,6.6a1.467,1.467,0,1,1,1.467-1.467A1.472,1.472,0,0,1,9.87,12.74Zm2.275-6.6H7.6V4.669a2.275,2.275,0,0,1,4.549,0Z" transform="translate(-1.065 -0.267)" fill="#bababa"/>
+        </g>
+      </g>
+    </g>
+    <g id="Component_14_1" data-name="Component 14 – 1" transform="translate(124 121)">
+      <g id="Group_1648" data-name="Group 1648">
+        <text id="_" data-name="*******" transform="translate(0 13)" fill="#bababa" font-size="12" font-family="SegoeUI-Light, Segoe UI" font-weight="300"><tspan x="0" y="0">*******</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>

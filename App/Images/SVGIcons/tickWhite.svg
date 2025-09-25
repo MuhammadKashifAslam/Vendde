@@ -1,0 +1,10 @@
+  <Svg
+      width={width}
+      height={height}
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 10.27 7.819"
+      id="Path 1333">
+      <Path
+        d="M3.268 6.185L.817 3.734 0 4.551l3.268 3.268 7-7L9.453 0z"
+        fill="#fff"></Path>
+    </Svg>
